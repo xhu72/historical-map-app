@@ -1,0 +1,9 @@
+# --- frontend (Next.js) ---
+frontend/node_modules
+frontend/.next/
+
+
+# --- backend (Python) ---
+backend/venv/
+backend/__pycache__/
+
