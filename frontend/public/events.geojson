@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "evt_0001",
+      "geometry": { "type": "Point", "coordinates": [-79.3832, 43.6532] },
+      "properties": {
+        "title": "Founding of York (Toronto)",
+        "year_start": 1793,
+        "summary": "In 1793, Lieutenant Governor John Graves Simcoe founded the town of York on the north shore of Lake Ontario, choosing the site for its defensible harbor. York was renamed Toronto in 1834.",
+        "sources": ["The Canadian Encyclopedia"]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_0002",
+      "geometry": { "type": "Point", "coordinates": [-79.3771, 43.6426] },
+      "properties": {
+        "title": "Battle of York",
+        "year_start": 1813,
+        "summary": "During the War of 1812, American forces attacked and briefly occupied York in April 1813, burning the parliament buildings. This event is often cited as a precursor to the British burning of Washington, D.C. the following year.",
+        "sources": ["Library and Archives Canada"]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evt_0003",
+      "geometry": { "type": "Point", "coordinates": [-79.3860, 43.6503] },
+      "properties": {
+        "title": "Toronto Incorporated as a City",
+        "year_start": 1834,
+        "summary": "On March 6, 1834, the town of York was incorporated as the City of Toronto, reverting to its original Indigenous-derived name. William Lyon Mackenzie became its first mayor.",
+        "sources": ["City of Toronto Archives"]
+      }
+    }
+  ]
+}
